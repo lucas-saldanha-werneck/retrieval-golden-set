@@ -1,4 +1,4 @@
-# rag-retrieval-bench
+# retrieval-golden-set
 
 Independent demo, not affiliated with BairesDev.
 
